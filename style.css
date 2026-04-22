@@ -1,0 +1,15 @@
+body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden; /* Prevents scrollbars in 3D mode */
+    background-color: #050505; /* Deep black for high contrast */
+    font-family: 'Inter', sans-serif;
+}
+
+#canvas-container {
+    width: 100vw;
+    height: 100vh;
+    display: block;
+}
+
+/* We can add a sleek HUD (Heads Up Display) later if needed */
