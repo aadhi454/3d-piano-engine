@@ -231,3 +231,7 @@ Made with **Three.js**, **Tone.js**, and a love for cinematic sound design.
 *Play something beautiful.* 🎶
 
 </div>
+
+## Browser Compatibility
+
+For the best experience, use a modern browser with WebGL 2.0 and Web Audio API support.
